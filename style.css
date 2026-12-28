@@ -31,3 +31,12 @@ footer { text-align: center; background: var(--primary); color: white; padding: 
   header img { width: 120px; height: 120px; }
   h1 { font-size: 1.6rem; }
 }
+/* Week 3: JavaScript features */
+body.dark { --bg: #121821; --text: #e6edf5; --primary: #2b6cb0; }
+.dark h1, .dark h2, .dark h3 { color: #90cdf4; }
+.dark article { background: #1e2733; }
+#themeBtn { position: absolute; top: 12px; right: 12px; }
+#topBtn { display: none; position: fixed; bottom: 20px; right: 20px; }
+.error { color: #d62828; }
+.success { color: #2a9d55; }
+header { padding-top: 64px; }
